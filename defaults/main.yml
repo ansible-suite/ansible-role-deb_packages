@@ -1,4 +1,22 @@
 ---
+
+## Default variables
+
+#### deb_packages [[[
+# **Dictionary**. Dictionary keyed by package name; values support `url`, optional `checksum`, and optional `version`.
+# Default value:
 deb_packages: {}
+# ]]]
+
+#### deb_packages_download_dir [[[
+# **String**. Directory on the controller used for downloaded packages. An empty value creates a temporary directory.
+# Default value:
 deb_packages_download_dir: ''
+# ]]]
+
+#### deb_packages_cleanup [[[
+# **Boolean**. Removes the automatically created controller temporary directory after installation.
+# A configured download directory is never removed.
+# Default value:
 deb_packages_cleanup: false
+# ]]]
