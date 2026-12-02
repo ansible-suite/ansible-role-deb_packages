@@ -65,6 +65,14 @@ rules:
     # Disable to allow for code comment blocks
     require-starting-space: False
 
+    # Required by ansible-lint
+    min-spaces-from-content: 1
+
+  # Required by ansible-lint
+  octal-values:
+    forbid-implicit-octal: true
+    forbid-explicit-octal: true
+
   # Disable comment indentation checks
   comments-indentation: False
 
